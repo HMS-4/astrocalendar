@@ -596,6 +596,16 @@ const allowedEmails = [
 "starsubrata.sd@gmail.com",
 "sushanta.sd62@gmail.com",
 
+//04 12 2026 to 03 12 2027nagpur class//
+"pavinasonwane@gmail.com",
+"mahihealthcare2006@gmail.com",
+"sharajeev3@gmail.com",
+"ashtankarv2@gmail.com",
+"poojahond@gmail.com",
+"swapnil0528@gmail.com",
+"rahulgadhawe26@gmail.com",
+
+
 
 ];
 
