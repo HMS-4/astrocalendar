@@ -605,12 +605,12 @@ const allowedEmails = [
 "ashtankarv2@gmail.com",
 "poojahond@gmail.com",
 "swapnil0528@gmail.com",
-"rahulgadhawe26@gmail.com"
+"rahulgadhawe26@gmail.com",
 
 
 //Masterclass Online 21 11 2026//
 
-"parishkawane0808@gmail.com",
+"parishkawane0808@gmail.com",   
 "aabidshk10@gmail.com",
 "goldstarfoils@gmail.com",
 "zala.73522@gmail.com",
