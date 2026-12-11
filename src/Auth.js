@@ -1115,6 +1115,9 @@ const allowedEmails = [
 "krunalcivil86@gmail.com",
 "dhaval.gec@gmail.com",
 "kprakashsha@gmail.com",
+"yadavsweety13@gmail.com",
+"sandipchoure90@gmail.com",
+"ankitrawat1356@gmail.com",
 
 ];
 
