@@ -1134,6 +1134,7 @@ const unlimitedAccessEmails = [
   "shah@harshubh.com",
   "class@harshubh.com",
   "info@harshubh.com",
+  "aashuhms@gmail.com",
 
 ];
 
