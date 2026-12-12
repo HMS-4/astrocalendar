@@ -1133,7 +1133,7 @@ const unlimitedAccessEmails = [
   "shah@harshubh.com",
   "class@harshubh.com",
   "info@harshubh.com",
-  "hmshq4@gmail.com",
+
 ];
 
 const Auth = ({ children }) => {
