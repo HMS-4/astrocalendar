@@ -329,7 +329,7 @@ const SESSION_TIME = 15 * 60 * 1000; // 15 minutes
 const allowedEmails = [
   "rupamdholakiya@gmail.com",
   "harshubh@gmail.com",
-  
+  "sheikhzeeshan07@gmail.com",
   "mishra.honey458@gmail.com",
   "neha@harshubh.com",
   "shah@harshubh.com",
