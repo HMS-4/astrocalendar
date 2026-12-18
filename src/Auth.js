@@ -1131,6 +1131,7 @@ const allowedEmails = [
 "gauravbhirad@gmail.com",
 "asbhanvadiya404@gmail.com",
 "nikhileshkhandelwal21@gmail.com",
+"sunilgunjal1203@gmail.com",
 ];
 
 // 🔓 Unlimited Access Emails (OUTSIDE COMPONENT)
