@@ -17,7 +17,8 @@
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "deploy:backend": "npm --prefix functions install && npm --prefix functions run build && firebase deploy --only functions,firestore:rules"
   },
   "eslintConfig": {
     "extends": [

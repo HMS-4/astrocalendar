@@ -1,6 +1,6 @@
 import { initializeApp } from "firebase/app";
 import { getAuth, GoogleAuthProvider } from "firebase/auth";
-
+import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
   apiKey: "AIzaSyAz9oNMa0tZD2e7x0qmCDuj4sigZrT7hoY",
@@ -18,3 +18,6 @@ const app = initializeApp(firebaseConfig);
 export const auth = getAuth(app);
 export const provider = new GoogleAuthProvider();
 
+// Database: the "enrollments" list that decides who can use the app.
+// It is filled automatically by the Graphy webhook (in the GannWheel project).
+export const db = getFirestore(app);
