@@ -17468,7 +17468,69 @@
   "title": "Trading Holiday",
   "type": "Trading Holiday",
   "description": "Christmas"
+},
+{
+  "date": "2027-01-26",
+  "title": "Trading Holiday",
+  "type": "Trading Holiday",
+  "description": "Republic Day"
+},
+{
+  "date": "2027-03-10",
+  "title": "Trading Holiday",
+  "type": "Trading Holiday",
+  "description": "Id-Ul-Fitr (Ramadan Eid)"
+},
+{
+  "date": "2027-03-22",
+  "title": "Trading Holiday",
+  "type": "Trading Holiday",
+  "description": "Holi"
+},
+{
+  "date": "2027-03-26",
+  "title": "Trading Holiday",
+  "type": "Trading Holiday",
+  "description": "Good Friday"
+},
+{
+  "date": "2027-04-14",
+  "title": "Trading Holiday",
+  "type": "Trading Holiday",
+  "description": "Dr. Baba Saheb Ambedkar Jayanti"
+},
+{
+  "date": "2027-04-15",
+  "title": "Trading Holiday",
+  "type": "Trading Holiday",
+  "description": "Shri Ram Navami"
+},
+{
+  "date": "2027-04-19",
+  "title": "Trading Holiday",
+  "type": "Trading Holiday",
+  "description": "Shri Mahavir Jayanti"
+},
+{
+  "date": "2027-05-17",
+  "title": "Trading Holiday",
+  "type": "Trading Holiday",
+  "description": "Bakri Id"
+},
+{
+  "date": "2027-06-16",
+  "title": "Trading Holiday",
+  "type": "Trading Holiday",
+  "description": "Muharram"
+},
+{
+  "date": "2027-10-29",
+  "title": "Trading Holiday",
+  "type": "Trading Holiday",
+  "description": "Diwali Laxmi Pujan (Muhurat Trading)"
 }
+
+
 ]
 
 
